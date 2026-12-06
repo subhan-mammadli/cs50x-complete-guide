@@ -4,7 +4,7 @@ This folder contains my progress for **Week 0** of Harvard's **CS50x: Introducti
 
 ## 📁 Repository Structure
 
-  * **`Penalty Game`**: An interactive Scratch project (Problem Set 0) demonstrating core programming logic.
+  * **`Penalty Game`**: An interactive Scratch project I built for Problem Set 0, demonstrating core programming logic. The `.sb3` file is kept in my private solutions archive.
   * **`Notes/`**: Comprehensive documentation on binary systems, data representation, and algorithmic thinking.
 
 -----
@@ -47,12 +47,11 @@ For the first Problem Set, I developed a **Penalty Shootout** game in Scratch. I
 
 -----
 
-## 🚀 How to Run the Project
+## 🚀 About the Project
 
-1.  Go to [Scratch MIT](https://www.google.com/search?q=https://scratch.mit.edu/).
-2.  Click on **File** \> **Load from your computer**.
-3.  Select the `.sb3` file located in this folder.
-4.  Click the **Green Flag** to start the game\!
+The Scratch project is kept in my private solutions archive to respect CS50's
+academic honesty policy. The notes above describe the logic and the concepts I
+practised while building it.
 
 -----
 

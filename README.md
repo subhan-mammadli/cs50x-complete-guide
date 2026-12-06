@@ -20,7 +20,7 @@ I came back to CS50x from Lecture 0. This time:
 - Sections watched and noted separately
 - Shorts watched for every topic
 - Every problem attempted on my own before looking at any solution
-- All notes and solutions published on GitHub as I go
+- All notes published on GitHub as I go (solutions kept private)
 - Reading CS textbooks alongside the course
 - Building Math foundations for CS in parallel
 - Improving my English from A2 toward B2
@@ -62,22 +62,23 @@ Outside of studying, I run a **laptop flipping business in Azerbaijan** — buyi
 cs50x-complete-guide/
 ├── lecture-00-scratch/       # Week 0 — Computational thinking
 │   ├── notes.md              # Binary, algorithms, abstraction
-│   ├── README.md
-│   └── pset0/                # Penalty Shootout game (Scratch)
+│   └── README.md
 │
-└── lecture-01-c/             # Week 1 — C programming
+├── lecture-01-c/             # Week 1 — C programming
+│   ├── notes/
+│   │   ├── main_lecture.md   # Data types, memory, compilation pipeline
+│   │   └── section.md        # CS50 tools: debug50, check50, style50
+│   ├── section1/             # Section exercises
+│   └── README.md
+│
+└── lecture-02-arrays/        # Week 2 — Arrays
     ├── notes/
-    │   ├── main_lecture.md   # Data types, memory, compilation pipeline
-    │   └── section.md        # CS50 tools: debug50, check50, style50
-    ├── pset1/
-    │   ├── mario-less/       # Right-aligned pyramid
-    │   ├── mario-more/       # Symmetric double pyramid
-    │   ├── cash/             # Greedy algorithm
-    │   └── credit/           # Luhn's Algorithm — card validation
+    ├── section2/             # Section exercises
     └── README.md
 ```
 
-*New lectures added as I progress through the course.*
+*New lectures added as I progress through the course. Problem set solutions are
+kept in a private archive.*
 
 ---
 
@@ -98,8 +99,9 @@ cs50x-complete-guide/
 
 ## ⚠️ Academic Honesty
 
-These solutions are shared for educational purposes only.  
-If you are currently enrolled in CS50x, attempt every problem yourself first — that's where the real learning happens.
+This repository shares notes and explanations, not problem set answers.
+Solutions are kept in a private archive so that anyone taking CS50x can still
+attempt every problem themselves — that's where the real learning happens.
 
 ---
 

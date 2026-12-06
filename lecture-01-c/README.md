@@ -5,12 +5,8 @@ This directory serves as the central hub for my **Week 1** journey in CS50x. It 
 ### 📁 Directory Layout
 
 * **`notes.md`**: A deep dive into lecture concepts, including data types, memory limits, and the compilation process.
-* **`pset1/`**: A dedicated subdirectory containing my solutions to the Week 1 Problem Sets:
-* `hello/` — Input and formatting.
-* `mario-less/` — Right-aligned pyramid logic.
-* `mario-more/` — Symmetric pyramid construction.
-* `cash/` — Greedy algorithm implementation.
-* `credit/` — Luhn’s Algorithm and brand identification.
+* **`section1/`**: Section exercises and the contacts program.
+* **Problem sets**: I solved `hello`, `mario-less`, `mario-more`, `cash`, and `credit`, but the solutions are kept in my private archive to respect CS50's academic honesty policy.
 
 
 
@@ -55,4 +51,6 @@ Through hands-on coding, I explored the physical limits of hardware:
 
 ### 🛡️ Academic Honesty
 
-This folder is a professional record of my work. If you are currently taking CS50x, please respect the course's integrity and use these files as a reference only after completing your own implementations.
+This folder is a record of my notes and section work. Problem set solutions are
+kept private. If you are currently taking CS50x, attempt every problem yourself
+first — that's where the real learning happens.
